@@ -8,14 +8,14 @@
     "launching": {
         "url": "https://api-lnc.cloud.toast.com/launching",
         "version": "v3.0",
-        "appKey": "1tG14W7Eg6fxkSqS",
-        "isEncoding": false
+        "appKey": "MXRHMTRXN0VnNmZ4a1NxUw==",
+        "isEncoding": true
     },
     "launchingInfo": {
         "url": "https://api-lnc.cloud.toast.com/launching",
         "version": "v3.0",
-        "appKey": "77va1DvJCwgqZaLv",
+        "appKey": "Nzd2YTFEdkpDd2dxWmFMdg==",
         "subKey": "launching.gamebase",
-        "isEncoding": false
+        "isEncoding": true
     }
 }
