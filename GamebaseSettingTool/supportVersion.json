@@ -1,7 +1,7 @@
 {
     "settingTool":     {
-        "minimum": "3.0.0",
-        "newest": "3.0.1"
+        "minimum": "3.1.0",
+        "newest": "3.1.0"
     },
     "unity":     [
         "2.84.2",
